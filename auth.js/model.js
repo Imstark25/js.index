@@ -1,0 +1,15 @@
+module.exports = Object.freeze({
+  brand: "S",
+  pageTitle: "Sign in",
+  heading: "Welcome back",
+  intro: "Sign in to your account to continue.",
+  emailLabel: "Email address",
+  emailPlaceholder: "you@example.com",
+  passwordLabel: "Password",
+  passwordPlaceholder: "Enter your password",
+  rememberLabel: "Remember me",
+  forgotPasswordLabel: "Forgot password?",
+  submitLabel: "Sign in",
+  signupPrompt: "Don't have an account?",
+  signupLabel: "Create one",
+});
