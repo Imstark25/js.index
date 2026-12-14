@@ -8,7 +8,7 @@ function renderLoginPage() {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f5f7ff" />
+    <meta name="theme-color" content="#2563eb" />
     <title>${model.pageTitle}</title>
     <style>
       * {
@@ -27,7 +27,7 @@ function renderLoginPage() {
         background:
           radial-gradient(ellipse at 15% 15%, rgba(116, 135, 255, 0.13), transparent 38%),
           radial-gradient(ellipse at 85% 85%, rgba(84, 191, 176, 0.12), transparent 38%),
-          #f5f7ff;
+          #2563eb;
       }
 
       body::before,
